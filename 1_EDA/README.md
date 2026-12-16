@@ -1,7 +1,7 @@
 
 # Exploratory Data Analysis w/ SQL: Job Market Analysis (India & Remote)
 
-![Project 1 Overview](..\Images\PROJECT_1_1_EDA.png)  
+![Project 1 Overview](https://github.com/shaikfayaz111301/SQL_DATA_ENGINEERING_PROJECTS/blob/main/Images/PROJECT_1_1_EDA.png?raw=true)  
 
 
 
