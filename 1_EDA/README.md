@@ -28,7 +28,7 @@ As a Data Engineer targeting roles in **India or remote environments**, deciding
 
 The dataset follows a star schema design consisting of:
 
-![ALT Text](../Images\1_2_Data_Warehouse.png)
+![DATA WAREHOUSE](https://github.com/shaikfayaz111301/SQL_DATA_ENGINEERING_PROJECTS/blob/main/Images/1_2_Data_Warehouse.png)
 
 - **Fact Table:** `job_postings_fact` — Central table containing job posting details (job titles, locations, remote status, salaries, and posting dates)
 - **Dimension Tables:**
