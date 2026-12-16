@@ -6,6 +6,7 @@ A hands-on SQL and Data Engineering portfolio featuring end-to-end Exploratory D
 
 ## Projects
 
+![Project 1 Overview](https://github.com/shaikfayaz111301/SQL_DATA_ENGINEERING_PROJECTS/blob/main/Images/PROJECT_1_1_EDA.png?raw=true)   
 ### 1. [Data Engineer Job Market Analysis (India & Remote) — SQL EDA](./1_EDA)
 * **Overview:** Exploratory Data Analysis of Data Engineer job postings across India and remote roles using a star-schema dataset (`job_postings_fact`, `company_dim`, `skills_dim`, `skills_job_dim`).
 * **Key Insights:**
