@@ -116,7 +116,8 @@ LEFT JOIN
 ON 
     cd.company_id=jpf.company_id
 GROUP BY
-    cd.name;
+    cd.name; 
+--hii
 -----------------------------
 /*Find the top 10 companies for posting jobs. 
 They must have >3000 postings.
