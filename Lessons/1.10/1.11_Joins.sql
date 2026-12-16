@@ -139,7 +139,7 @@ where
 GROUP BY
    cd.name
 HAVING COUNT(jpf.job_id)>3000
-ORDER BY posting_count 
+ORDER BY posting_count DESC
 LIMIT 10;
       
 ---------------------------------
