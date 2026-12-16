@@ -117,7 +117,8 @@ ON
     cd.company_id=jpf.company_id
 GROUP BY
     cd.name; 
---hii
+--hiiC:\Users\Fayaz shaik\Documents\SQL_Data_Engineering_projects\Lessons\1.10\1.11_Joins.sql
+
 -----------------------------
 /*Find the top 10 companies for posting jobs. 
 They must have >3000 postings.
